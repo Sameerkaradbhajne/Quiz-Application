@@ -1,6 +1,6 @@
 # 🚀 QuizMode - Interactive Quiz Application
 
-![QuizMode Preview]quiz-application-nine-xi.vercel.app
+WEBSITE LINK: quiz-application-nine-xi.vercel.app
 
 > A premium, dark-themed quiz experience built with **React**, **Tailwind CSS v4**, and **Framer Motion**.
 
